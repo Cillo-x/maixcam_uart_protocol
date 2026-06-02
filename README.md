@@ -13,11 +13,8 @@ MaixCDK 二进制 UART 协议的 Python 实现。编解码帧、与 MaixCam 串�
 ## 安装
 
 ```bash
-# 从 PyPI（发布后）
-uv add maixcam-uart-protocol
-
-# 从 Git 仓库直接引用
-uv add git+https://github.com/你的用户名/maixcam_uart_protocol.git
+# 从 GitHub 直接引用
+uv add git+https://github.com/Cillo-x/maixcam_uart_protocol.git
 
 # 本地路径（editable 模式，方便联调）
 uv add ~/maixcam_uart_protocol
